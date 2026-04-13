@@ -1,0 +1,16 @@
+{
+  "name": "application-quality-assurance",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @aqa/web",
+    "dev:api": "npm run dev --workspace @aqa/api",
+    "build:web": "npm run build --workspace @aqa/web",
+    "lint:web": "npm run lint --workspace @aqa/web",
+    "typecheck:web": "npm run typecheck --workspace @aqa/web",
+    "typecheck:api": "npm run typecheck --workspace @aqa/api"
+  }
+}
